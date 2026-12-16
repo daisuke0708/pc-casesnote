@@ -18,5 +18,5 @@
     "bluetooth":  false,
     "wiredLan":  false,
     "chargeMin":  50,
-    "batteryHealthMin":  40
+    "batteryHealthMin":  100
 }
