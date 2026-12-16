@@ -1,0 +1,22 @@
+{
+    "case":  "Mediabound株式会社_20261204",
+    "model":  "dynabook S73",
+    "cpu":  "Core i5 第10世代",
+    "memory":  "16",
+    "ssd":  "256",
+    "hddGB":  0,
+    "os":  "Windows 11 Pro 64bit",
+    "office":  true,
+    "pkKeyword":  "プロダクトキー|product ?key|ライセンス|PK",
+    "note":  "",
+    "manufacturer":  "dynabook",
+    "screenSize":  "13.3",
+    "resolution":  "HD・FHD",
+    "gpu":  true,
+    "camera":  true,
+    "wifi":  true,
+    "bluetooth":  false,
+    "wiredLan":  false,
+    "chargeMin":  50,
+    "batteryHealthMin":  40
+}
