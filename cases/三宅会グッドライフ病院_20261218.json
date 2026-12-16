@@ -1,0 +1,22 @@
+{
+    "case":  "三宅会グッドライフ病院_20261218",
+    "model":  "Fujitsu LIFEBOOK",
+    "cpu":  "Core i5 第8世代",
+    "memory":  "8",
+    "ssd":  "256",
+    "hddGB":  0,
+    "os":  "Windows 11 Pro 64bit 25H2",
+    "office":  false,
+    "pkKeyword":  "プロダクトキー|product ?key|ライセンス|PK",
+    "note":  "",
+    "manufacturer":  "Fujitsu",
+    "screenSize":  "15.6",
+    "resolution":  "FHD",
+    "gpu":  true,
+    "camera":  true,
+    "wifi":  true,
+    "bluetooth":  false,
+    "wiredLan":  false,
+    "chargeMin":  50,
+    "batteryHealthMin":  40
+}
