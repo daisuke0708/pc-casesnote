@@ -1,0 +1,22 @@
+{
+    "case":  "株式会社Notoカレッジ_20261221",
+    "model":  "NEC VersaPro VKT16/B",
+    "cpu":  "Core i5 第8世代",
+    "memory":  "8",
+    "ssd":  "258",
+    "hddGB":  0,
+    "os":  "Windows 11 Pro 64bit",
+    "office":  true,
+    "pkKeyword":  "プロダクトキー|product ?key|ライセンス|PK",
+    "note":  "",
+    "manufacturer":  "NEC",
+    "screenSize":  "13.3",
+    "resolution":  "HD",
+    "gpu":  true,
+    "camera":  true,
+    "wifi":  true,
+    "bluetooth":  false,
+    "wiredLan":  false,
+    "chargeMin":  50,
+    "batteryHealthMin":  40
+}
