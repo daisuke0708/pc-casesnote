@@ -1,0 +1,22 @@
+{
+    "case":  "都築テクノサービス株式会社_20261225",
+    "model":  "LIFEBOOK A576/P",
+    "cpu":  "Core i5 第6世代",
+    "memory":  "8",
+    "ssd":  "512",
+    "hddGB":  0,
+    "os":  "Windows 10 Pro 64bit",
+    "office":  false,
+    "pkKeyword":  "プロダクトキー|product ?key|ライセンス|PK",
+    "note":  "",
+    "manufacturer":  "Fujitsu",
+    "screenSize":  "15.6",
+    "resolution":  "FHD",
+    "gpu":  true,
+    "camera":  false,
+    "wifi":  true,
+    "bluetooth":  false,
+    "wiredLan":  false,
+    "chargeMin":  50,
+    "batteryHealthMin":  40
+}
