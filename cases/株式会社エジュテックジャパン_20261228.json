@@ -1,0 +1,22 @@
+{
+    "case":  "株式会社エジュテックジャパン_20261228",
+    "model":  "Microsoft Surface Go2",
+    "cpu":  "Pentium",
+    "memory":  "4",
+    "ssd":  "64以上",
+    "hddGB":  0,
+    "os":  "Windows 11 Pro 64bit",
+    "office":  false,
+    "pkKeyword":  "プロダクトキー|product ?key|ライセンス|PK",
+    "note":  "",
+    "manufacturer":  "Microsoft",
+    "screenSize":  "10.5",
+    "resolution":  "",
+    "gpu":  true,
+    "camera":  true,
+    "wifi":  true,
+    "bluetooth":  false,
+    "wiredLan":  false,
+    "chargeMin":  50,
+    "batteryHealthMin":  40
+}
