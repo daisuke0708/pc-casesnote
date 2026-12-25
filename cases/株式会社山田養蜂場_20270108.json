@@ -1,0 +1,22 @@
+{
+    "case":  "株式会社山田養蜂場_20270108",
+    "model":  "Dell Latitude 3540",
+    "cpu":  "Core i5 第13世代",
+    "memory":  "16",
+    "ssd":  "256",
+    "hddGB":  0,
+    "os":  "Windows 11 Pro 64bit",
+    "office":  false,
+    "pkKeyword":  "プロダクトキー|product ?key|ライセンス|PK",
+    "note":  "",
+    "manufacturer":  "DELL",
+    "screenSize":  "15.6",
+    "resolution":  "",
+    "gpu":  true,
+    "camera":  true,
+    "wifi":  true,
+    "bluetooth":  false,
+    "wiredLan":  true,
+    "chargeMin":  50,
+    "batteryHealthMin":  40
+}
